@@ -16,3 +16,6 @@ Personal evolving technical library, maintained with AI assistance.
 目录按需增长：readings/（来源解读）、topics/（专题文章）、architecture/（架构）、practice/（实践）、principles/（原则）、questions/（开放问题）。
 
 公开仓库仅收录适合公开的内容。区分事实、观点、建议、用户反馈与待验证假设。
+
+## 视觉知识
+技术文章包含 Mermaid 和 SVG 图示，独立资产位于 assets/，通过正文直接阅读，与技术结论同步演进。
