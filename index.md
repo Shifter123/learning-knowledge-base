@@ -7,6 +7,10 @@
 [Reflective Memory：从 Agent 记忆到持续学习系统](topics/reflective-memory.md)
 专题技术文章，涵盖记忆与学习的区别、Harness、Agent-centric 架构、证据链、运行时、可靠性及效果评估。包含学习闭环、Agent-centric 架构和演进地图三幅 SVG，以及 Mermaid 机制图。基于讨论综合，原文及实验待进一步核验。
 
+### Agent Organization
+[从 AI 工具到持续学习的智能组织](topics/agent-organization.md)
+专题综述：多 Agent 与 RM 的价值、成本模型、组织学习、对照评估及四幅 SVG 图示。
+
 ### Agent Training
 [WorkFactory：从专业工作意图到可执行的 Agent 训练环境](readings/workfactory.md)
 深度解读：语义依赖、执行修复、教师轨迹、实验与工程启发；基于二手解读，原论文待核验。
