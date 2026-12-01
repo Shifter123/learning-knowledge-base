@@ -1,8 +1,16 @@
-# 知识索引
+# 阅读索引
 更新：2026-12-01
 
-- [Reflective Memory 专题](topics/reflective-memory.md)：学习闭环、运行时、治理、评估。
+## 正式阅读产物
+
+### Agent Memory
+[Reflective Memory：从 Agent 记忆到持续学习系统](topics/reflective-memory.md)
+专题技术文章，涵盖记忆与学习的区别、Harness、Agent-centric 架构、证据链、运行时、可靠性及效果评估。基于讨论综合，原文及实验待进一步核验。
+
+## 配套技术资料
 - [Agent-centric Memory](architecture/agent-centric-memory.md)：身份、作用域、迁移。
 - [Qoder RM 实践](practice/qoder-rm-implementation.md)：用户反馈与待验证事项。
-- [Google RM 系列参考](readings/google-reflective-memory-series.md)：原始链接。
-- [维护规范](AGENTS.md)。
+- [Google RM 系列参考](readings/google-reflective-memory-series.md)：原始链接与参考实现。
+
+## 维护
+[维护规范](AGENTS.md)。
