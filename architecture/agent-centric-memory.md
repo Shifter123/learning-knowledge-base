@@ -1,6 +1,8 @@
 # Agent-centric Memory
 日期：2026-12-01；状态：设计建议
 
+![Agent-centric 架构](../assets/reflective-memory/agent-centric-memory.svg)
+
 - Agent：稳定逻辑身份，私有轨迹及经验；存储独立于工作目录。
 - User：授权范围内共享偏好，唯一权威来源。
 - Repository：薄层权威项目知识，优先引用代码、README、AGENTS.md；稳定仓库映射，歧义不合并。
