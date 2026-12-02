@@ -1,5 +1,5 @@
 # 阅读索引
-更新：2026-12-01
+更新：2026-12-02
 
 ## 正式阅读产物
 
@@ -17,7 +17,7 @@
 
 ## 配套技术资料
 - [Agent-centric Memory](architecture/agent-centric-memory.md)：身份、作用域、迁移。
-- [Qoder RM 实践](practice/qoder-rm-implementation.md)：用户反馈与待验证事项。
+- [Qoder Reflective Memory 适配实践：踩坑复盘与架构收敛](practice/qoder-rm-implementation.md)：11 项问题、采集架构演进图、Hook 时序、反思隔离、状态语义、恢复与验收；区分实施反馈与待验证建议。
 - [Google RM 系列参考](readings/google-reflective-memory-series.md)：原始链接与参考实现。
 
 ## 维护
