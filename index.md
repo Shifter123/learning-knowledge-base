@@ -1,5 +1,5 @@
 # 阅读索引
-更新：2026-12-02
+更新：2026-12-03
 
 ## 正式阅读产物
 
@@ -14,6 +14,10 @@
 ### Agent Training
 [WorkFactory：从专业工作意图到可执行的 Agent 训练环境](readings/workfactory.md)
 深度解读：语义依赖、执行修复、教师轨迹、实验与工程启发；基于二手解读，原论文待核验。
+
+### Agent Engineering
+[Loops You Can Trust：从 Agent 执行到可信工作闭环](readings/loops-you-can-trust.md)
+深度解读：验证瓶颈、可观测工具、执行隔离、质量门禁、自动调度、StyleX 迁移与持续学习；基于公开转载，区分作者实践与工程推论。
 
 ## 配套技术资料
 - [Agent-centric Memory](architecture/agent-centric-memory.md)：身份、作用域、迁移。
