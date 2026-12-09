@@ -1,5 +1,5 @@
 # 阅读索引
-更新：2026-12-03
+更新：2026-12-09
 
 ## 正式阅读产物
 
@@ -20,6 +20,7 @@
 深度解读：验证瓶颈、可观测工具、执行隔离、质量门禁、自动调度、StyleX 迁移与持续学习；基于公开转载，区分作者实践与工程推论。
 
 ## 配套技术资料
+- [把开发团队的 Agent 接成工作图](architecture/software-delivery-graph.md)：用功能交付与缺陷修复说明两层主管、局部返工、独立验收与新增角色的条件。
 - [Agent-centric Memory](architecture/agent-centric-memory.md)：身份、作用域、迁移。
 - [Qoder Reflective Memory 适配实践：踩坑复盘与架构收敛](practice/qoder-rm-implementation.md)：11 项问题、采集架构演进图、Hook 时序、反思隔离、状态语义、恢复与验收；区分实施反馈与待验证建议。
 - [Google RM 系列参考](readings/google-reflective-memory-series.md)：原始链接与参考实现。

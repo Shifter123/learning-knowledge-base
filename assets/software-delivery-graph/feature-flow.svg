@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368pt" height="365pt" viewBox="0.00 0.00 368.30 364.80" role="img" aria-label="功能交付图，开发与用例设计并行，候选版本接受独立审查和测试，程序门禁按证据放行或定向退回">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 350.4)">
+<title>Approval</title>
+<polygon fill="#ffffff" stroke="transparent" points="-14.4,14.4 -14.4,-350.4 353.9,-350.4 353.9,14.4 -14.4,14.4"/>
+<!-- contract -->
+<g id="node1" class="node">
+<title>contract</title>
+<path fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" d="M256.5,-336C256.5,-336 151.5,-336 151.5,-336 145.5,-336 139.5,-330 139.5,-324 139.5,-324 139.5,-310 139.5,-310 139.5,-304 145.5,-298 151.5,-298 151.5,-298 256.5,-298 256.5,-298 262.5,-298 268.5,-304 268.5,-310 268.5,-310 268.5,-324 268.5,-324 268.5,-330 262.5,-336 256.5,-336"/>
+<text text-anchor="middle" x="204" y="-320.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">工作流主管</text>
+<text text-anchor="middle" x="204" y="-307.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">确定范围和验收条件</text>
+</g>
+<!-- build -->
+<g id="node2" class="node">
+<title>build</title>
+<path fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" d="M180.5,-269C180.5,-269 75.5,-269 75.5,-269 69.5,-269 63.5,-263 63.5,-257 63.5,-257 63.5,-243 63.5,-243 63.5,-237 69.5,-231 75.5,-231 75.5,-231 180.5,-231 180.5,-231 186.5,-231 192.5,-237 192.5,-243 192.5,-243 192.5,-257 192.5,-257 192.5,-263 186.5,-269 180.5,-269"/>
+<text text-anchor="middle" x="128" y="-253.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">需求开发员</text>
+<text text-anchor="middle" x="128" y="-240.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">实现、运行局部检查</text>
+</g>
+<!-- contract&#45;&gt;build -->
+<g id="edge1" class="edge">
+<title>contract-&gt;build</title>
+<path fill="none" stroke="#586c7a" stroke-width="1.25" d="M182.83,-297.89C173.94,-290.29 163.5,-281.36 154.13,-273.35"/>
+<polygon fill="#586c7a" stroke="#586c7a" stroke-width="1.25" points="155.48,-271.5 149.06,-269.01 152.52,-274.96 155.48,-271.5"/>
+</g>
+<!-- cases -->
+<g id="node3" class="node">
+<title>cases</title>
+<path fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" d="M327.5,-269C327.5,-269 234.5,-269 234.5,-269 228.5,-269 222.5,-263 222.5,-257 222.5,-257 222.5,-243 222.5,-243 222.5,-237 228.5,-231 234.5,-231 234.5,-231 327.5,-231 327.5,-231 333.5,-231 339.5,-237 339.5,-243 339.5,-243 339.5,-257 339.5,-257 339.5,-263 333.5,-269 327.5,-269"/>
+<text text-anchor="middle" x="281" y="-253.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">测试员</text>
+<text text-anchor="middle" x="281" y="-240.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">设计独立验收用例</text>
+</g>
+<!-- contract&#45;&gt;cases -->
+<g id="edge2" class="edge">
+<title>contract-&gt;cases</title>
+<path fill="none" stroke="#586c7a" stroke-width="1.25" d="M225.45,-297.89C234.46,-290.29 245.03,-281.36 254.52,-273.35"/>
+<polygon fill="#586c7a" stroke="#586c7a" stroke-width="1.25" points="256.17,-274.94 259.67,-269.01 253.23,-271.46 256.17,-274.94"/>
+</g>
+<!-- review -->
+<g id="node4" class="node">
+<title>review</title>
+<path fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" d="M128.5,-192C128.5,-192 59.5,-192 59.5,-192 53.5,-192 47.5,-186 47.5,-180 47.5,-180 47.5,-166 47.5,-166 47.5,-160 53.5,-154 59.5,-154 59.5,-154 128.5,-154 128.5,-154 134.5,-154 140.5,-160 140.5,-166 140.5,-166 140.5,-180 140.5,-180 140.5,-186 134.5,-192 128.5,-192"/>
+<text text-anchor="middle" x="94" y="-176.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">代码审查员</text>
+<text text-anchor="middle" x="94" y="-163.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">审查本次变更</text>
+</g>
+<!-- build&#45;&gt;review -->
+<g id="edge3" class="edge">
+<title>build-&gt;review</title>
+<path fill="none" stroke="#586c7a" stroke-width="1.25" d="M107.48,-230.76C99.39,-223.57 92,-217 92,-217 92,-217 92,-206 92,-206 92,-206 92.19,-203.03 92.44,-198.91"/>
+<polygon fill="#586c7a" stroke="#586c7a" stroke-width="1.25" points="94.72,-198.87 92.86,-192.24 90.18,-198.59 94.72,-198.87"/>
+<text text-anchor="middle" x="112" y="-209" font-family="Noto Sans CJK SC" font-size="10.00" fill="#455569">候选版本</text>
+</g>
+<!-- test -->
+<g id="node5" class="node">
+<title>test</title>
+<path fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" d="M287.5,-192C287.5,-192 182.5,-192 182.5,-192 176.5,-192 170.5,-186 170.5,-180 170.5,-180 170.5,-166 170.5,-166 170.5,-160 176.5,-154 182.5,-154 182.5,-154 287.5,-154 287.5,-154 293.5,-154 299.5,-160 299.5,-166 299.5,-166 299.5,-180 299.5,-180 299.5,-186 293.5,-192 287.5,-192"/>
+<text text-anchor="middle" x="235" y="-176.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">测试员与 CI</text>
+<text text-anchor="middle" x="235" y="-163.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">执行用例并留存结果</text>
+</g>
+<!-- build&#45;&gt;test -->
+<g id="edge4" class="edge">
+<title>build-&gt;test</title>
+<path fill="none" stroke="#586c7a" stroke-width="1.25" d="M144.77,-230.51C155.34,-218.86 167,-206 167,-206 167,-206 177.68,-200.97 190.58,-194.9"/>
+<polygon fill="#586c7a" stroke="#586c7a" stroke-width="1.25" points="191.72,-196.88 196.63,-192.06 189.78,-192.77 191.72,-196.88"/>
+<text text-anchor="middle" x="187" y="-209" font-family="Noto Sans CJK SC" font-size="10.00" fill="#455569">同一版本</text>
+</g>
+<!-- cases&#45;&gt;test -->
+<g id="edge5" class="edge">
+<title>cases-&gt;test</title>
+<path fill="none" stroke="#586c7a" stroke-width="1.25" d="M269.86,-230.84C263.81,-220.97 256.24,-208.63 249.7,-197.97"/>
+<polygon fill="#586c7a" stroke="#586c7a" stroke-width="1.25" points="251.53,-196.6 246.19,-192.25 247.65,-198.98 251.53,-196.6"/>
+<text text-anchor="middle" x="271" y="-209" font-family="Noto Sans CJK SC" font-size="10.00" fill="#455569">用例</text>
+</g>
+<!-- gate -->
+<g id="node6" class="node">
+<title>gate</title>
+<path fill="#e5f3ee" stroke="#41806e" stroke-width="1.2" d="M201.5,-115C201.5,-115 84.5,-115 84.5,-115 78.5,-115 72.5,-109 72.5,-103 72.5,-103 72.5,-89 72.5,-89 72.5,-83 78.5,-77 84.5,-77 84.5,-77 201.5,-77 201.5,-77 207.5,-77 213.5,-83 213.5,-89 213.5,-89 213.5,-103 213.5,-103 213.5,-109 207.5,-115 201.5,-115"/>
+<text text-anchor="middle" x="143" y="-99.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">程序门禁</text>
+<text text-anchor="middle" x="143" y="-86.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">核对版本、证据和权限</text>
+</g>
+<!-- review&#45;&gt;gate -->
+<g id="edge6" class="edge">
+<title>review-&gt;gate</title>
+<path fill="none" stroke="#586c7a" stroke-width="1.25" d="M105.86,-153.84C112.31,-143.97 120.38,-131.63 127.34,-120.97"/>
+<polygon fill="#586c7a" stroke="#586c7a" stroke-width="1.25" points="129.43,-121.93 131.08,-115.25 125.62,-119.45 129.43,-121.93"/>
+<text text-anchor="middle" x="142" y="-132" font-family="Noto Sans CJK SC" font-size="10.00" fill="#455569">审查结论</text>
+</g>
+<!-- test&#45;&gt;gate -->
+<g id="edge7" class="edge">
+<title>test-&gt;gate</title>
+<path fill="none" stroke="#586c7a" stroke-width="1.25" d="M212.73,-153.84C200.05,-143.51 184.07,-130.48 170.6,-119.5"/>
+<polygon fill="#586c7a" stroke="#586c7a" stroke-width="1.25" points="171.86,-117.59 165.38,-115.25 168.98,-121.12 171.86,-117.59"/>
+<text text-anchor="middle" x="215" y="-132" font-family="Noto Sans CJK SC" font-size="10.00" fill="#455569">测试结果</text>
+</g>
+<!-- fail -->
+<g id="node7" class="node">
+<title>fail</title>
+<path fill="#fff2e6" stroke="#aa7441" stroke-width="1.2" d="M81.5,-38C81.5,-38 12.5,-38 12.5,-38 6.5,-38 0.5,-32 0.5,-26 0.5,-26 0.5,-12 0.5,-12 0.5,-6 6.5,0 12.5,0 12.5,0 81.5,0 81.5,0 87.5,0 93.5,-6 93.5,-12 93.5,-12 93.5,-26 93.5,-26 93.5,-32 87.5,-38 81.5,-38"/>
+<text text-anchor="middle" x="47" y="-22.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">退回责任单元</text>
+<text text-anchor="middle" x="47" y="-9.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">附上失败证据</text>
+</g>
+<!-- gate&#45;&gt;fail -->
+<g id="edge8" class="edge">
+<title>gate-&gt;fail</title>
+<path fill="none" stroke="#586c7a" stroke-width="1.25" d="M119.76,-76.84C106.53,-66.51 89.85,-53.48 75.8,-42.5"/>
+<polygon fill="#586c7a" stroke="#586c7a" stroke-width="1.25" points="76.88,-40.46 70.36,-38.25 74.08,-44.04 76.88,-40.46"/>
+<text text-anchor="middle" x="121" y="-55" font-family="Noto Sans CJK SC" font-size="10.00" fill="#455569">发现问题</text>
+</g>
+<!-- ok -->
+<g id="node8" class="node">
+<title>ok</title>
+<path fill="#e5f3ee" stroke="#41806e" stroke-width="1.2" d="M264.5,-38C264.5,-38 135.5,-38 135.5,-38 129.5,-38 123.5,-32 123.5,-26 123.5,-26 123.5,-12 123.5,-12 123.5,-6 129.5,0 135.5,0 135.5,0 264.5,0 264.5,0 270.5,0 276.5,-6 276.5,-12 276.5,-12 276.5,-26 276.5,-26 276.5,-32 270.5,-38 264.5,-38"/>
+<text text-anchor="middle" x="200" y="-22.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">证据齐备</text>
+<text text-anchor="middle" x="200" y="-9.4" font-family="Noto Sans CJK SC" font-size="12.00" fill="#172a3a">按授权合并或交给人审批</text>
+</g>
+<!-- gate&#45;&gt;ok -->
+<g id="edge9" class="edge">
+<title>gate-&gt;ok</title>
+<path fill="none" stroke="#586c7a" stroke-width="1.25" d="M156.8,-76.84C164.37,-66.88 173.86,-54.4 182.01,-43.67"/>
+<polygon fill="#586c7a" stroke="#586c7a" stroke-width="1.25" points="184.01,-44.8 186.13,-38.25 180.39,-42.05 184.01,-44.8"/>
+<text text-anchor="middle" x="185" y="-55" font-family="Noto Sans CJK SC" font-size="10.00" fill="#455569">通过</text>
+</g>
+<!-- fail&#45;&gt;build -->
+<g id="edge10" class="edge">
+<title>fail:w-&gt;build:w</title>
+<path fill="none" stroke="#aa7441" stroke-width="1.25" stroke-dasharray="5,2" d="M26,-38 V-56 H12 V-250 H56"/>
+<polygon fill="#aa7441" stroke="#aa7441" stroke-width="1.25" points="56,-252 62,-250 56,-248"/>
+<text text-anchor="middle" x="31" y="-215" font-family="Noto Sans CJK SC" font-size="10.00" fill="#455569">实现有误</text>
+</g>
+</g>
+</svg>
