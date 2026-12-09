@@ -62,6 +62,7 @@ CSV 缺陷有两个不同的去向。本次补丁修好导出功能，回归用�
 
 ## 来源与关联阅读
 
+- 关于节点内循环、两条回边及其证据边界，可先读[Hanako《Loops and Graphs》精读](../readings/agent-loops-and-graphs-hanako.md)。
 - Hanako，2026-08-23。原文给出节点内循环、节点间依赖、局部退回和学习回边。[Loops and Graphs](https://x.com/hanakoxbt/status/2091515787366306154)
 - 关于执行环境与验收证据，见[从 Agent 执行到可信工作闭环](../readings/loops-you-can-trust.md)。
 - 关于多角色分工的成本以及何时增加并行度，见[从 AI 工具到持续学习的智能组织](../topics/agent-organization.md)。

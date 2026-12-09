@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482" height="660" viewBox="0 0 482 660" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">Agent 工作图中的三种反馈</title>
+  <desc id="desc">本次拆分后，一个工作单元先在内部检查并修正。局部通过才提交给门禁。门禁若拒绝，将证据退回失败的工作单元。通过后保留结果，从中提炼并验证适用约束，供下次拆分使用。</desc>
+  <defs>
+    <marker id="ordinary" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L7 4L1 7" fill="none" stroke="#445568" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="local" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L7 4L1 7" fill="none" stroke="#146558" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="repair" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L7 4L1 7" fill="none" stroke="#a24723" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="learn" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L7 4L1 7" fill="none" stroke="#5c4984" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="482" height="660" rx="10" fill="#fff"/>
+  <g font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#203146">
+    <text x="115" y="24" font-size="16" font-weight="700" fill="#53657a">本次任务</text>
+    <rect x="115" y="37" width="338" height="48" rx="8" fill="#f2f5f8" stroke="#9eacb9" stroke-width="1.5"/>
+    <text x="284" y="67" font-size="20" font-weight="700" text-anchor="middle">Splitter · 拆分任务</text>
+    <path d="M284 86V111" fill="none" stroke="#445568" stroke-width="1.8" marker-end="url(#ordinary)"/>
+
+    <rect x="115" y="115" width="338" height="150" rx="10" fill="#edf7f3" stroke="#438171" stroke-width="1.7"/>
+    <text x="137" y="145" font-size="20" font-weight="700" fill="#174e43">Worker · 单个工作单元</text>
+    <rect x="137" y="162" width="117" height="41" rx="6" fill="#fff" stroke="#77a598"/>
+    <rect x="314" y="162" width="117" height="41" rx="6" fill="#fff" stroke="#77a598"/>
+    <text x="195.5" y="188" text-anchor="middle" font-size="18">生成或修正</text>
+    <text x="372.5" y="188" text-anchor="middle" font-size="18">局部检查</text>
+    <path d="M255 182H308" fill="none" stroke="#146558" stroke-width="1.8" marker-end="url(#local)"/>
+    <path d="M373 204V224H196V207" fill="none" stroke="#146558" stroke-width="1.8" marker-end="url(#local)"/>
+    <text x="284" y="248" text-anchor="middle" font-size="16" fill="#146558">检查失败，单元内再修正</text>
+    <path d="M284 266V302" fill="none" stroke="#445568" stroke-width="1.8" marker-end="url(#ordinary)"/>
+    <text x="296" y="289" font-size="15" fill="#445568">局部通过</text>
+
+    <rect x="115" y="306" width="338" height="54" rx="8" fill="#f2f5f8" stroke="#9eacb9" stroke-width="1.5"/>
+    <text x="284" y="339" text-anchor="middle" font-size="20" font-weight="700">Gate · 验收本次候选结果</text>
+    <path d="M114 333H20V138H110" fill="none" stroke="#a24723" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#repair)"/>
+    <text x="31" y="237" font-size="16" font-weight="700" fill="#923d1d">门禁退回</text>
+    <text x="31" y="261" font-size="14" fill="#923d1d">附失败证据</text>
+    <path d="M284 361V394" fill="none" stroke="#445568" stroke-width="1.8" marker-end="url(#ordinary)"/>
+    <text x="296" y="383" font-size="15" fill="#445568">验收通过</text>
+    <rect x="115" y="398" width="338" height="46" rx="8" fill="#f2f5f8" stroke="#9eacb9" stroke-width="1.5"/>
+    <text x="284" y="427" text-anchor="middle" font-size="18">保留产物与验收证据</text>
+
+    <path d="M284 445V488" fill="none" stroke="#5c4984" stroke-width="1.8" marker-end="url(#learn)"/>
+    <text x="115" y="477" font-size="16" font-weight="700" fill="#5c4984">跨次学习</text>
+    <rect x="115" y="492" width="338" height="66" rx="8" fill="#f4f1f9" stroke="#9a8ab1" stroke-width="1.5"/>
+    <text x="284" y="519" text-anchor="middle" font-size="20" font-weight="700" fill="#4f3c73">提炼并验证约束</text>
+    <text x="284" y="544" text-anchor="middle" font-size="16" fill="#5c4984">记录适用条件与证据</text>
+    <path d="M284 559V586" fill="none" stroke="#5c4984" stroke-width="1.8" marker-end="url(#learn)"/>
+    <rect x="115" y="590" width="338" height="51" rx="8" fill="#f4f1f9" stroke="#9a8ab1" stroke-width="1.5"/>
+    <text x="284" y="621" text-anchor="middle" font-size="20" font-weight="700" fill="#4f3c73">Splitter · 用于下次拆分</text>
+  </g>
+</svg>

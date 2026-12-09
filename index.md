@@ -19,6 +19,9 @@
 [Loops You Can Trust：从 Agent 执行到可信工作闭环](readings/loops-you-can-trust.md)
 深度解读：验证瓶颈、可观测工具、执行隔离、质量门禁、自动调度、StyleX 迁移与持续学习；基于公开转载，区分作者实践与工程推论。
 
+[精读 Hanako《Loops and Graphs》：Agent 如何验收、返工与学习](readings/agent-loops-and-graphs-hanako.md)
+深度解读。通过模块迁移解释四类节点、局部返工、学习回边和按风险审批，附可复算的并行与重试成本例子。
+
 ## 配套技术资料
 - [把开发团队的 Agent 接成工作图](architecture/software-delivery-graph.md)：用功能交付与缺陷修复说明两层主管、局部返工、独立验收与新增角色的条件。
 - [Agent-centric Memory](architecture/agent-centric-memory.md)：身份、作用域、迁移。
